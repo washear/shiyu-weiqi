@@ -1,7 +1,11 @@
 # 《石语围棋》功能与使用说明
 ## 下载安卓版
 
-最新版压缩包（说明 MD + APK，解压后覆盖安装）：https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk
+百度网盘（推荐）：https://pan.baidu.com/s/1lKuER1SY4vgpBoJUu6JCRA?pwd=52se 提取码 52se
+
+谷歌云盘：https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk
+
+压缩包内含说明 MD + APK，解压后覆盖安装。
 
 > 落子有声，石语解棋。
 > 安卓版，离线可用（直播棋谱、联网导入、自定义 AI API 需联网）。
