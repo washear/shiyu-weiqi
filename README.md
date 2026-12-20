@@ -1,7 +1,7 @@
 # 《石语围棋》功能与使用说明
 ## 下载安卓版
 
-百度网盘（推荐）：https://pan.baidu.com/s/15qpr6o4ockODEaVzAVWwjw?pwd=cacd 提取码 cacd
+百度网盘（推荐）：https://pan.baidu.com/s/190PFG9TdvrL41uRc62NT1A?pwd=sw6s 提取码 sw6s
 
 谷歌云盘：https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk
 
@@ -9,7 +9,7 @@
 
 > 落子有声，石语解棋。
 > 安卓版，离线可用（直播棋谱、联网导入、自定义 AI API 需联网）。
-> 版本：0.4.7（2026-12-20）
+> 版本：0.4.8（2026-12-20）
 > 反馈邮箱：hunsun281@gmail.com（发现 bug 或有功能建议请写信，注明页面、操作步骤、手机型号）
 
 ---
