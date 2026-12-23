@@ -1,7 +1,7 @@
 {
-  "version": "0.9.66",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.66/shiyu-weiqi-0.9.66.apk",
-  "baidu_url": "https://pan.baidu.com/s/1USDlwRqPSRtX66lAEA4lgg?pwd=5w6q",
+  "version": "0.9.67",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.67/shiyu-weiqi-0.9.67.apk",
+  "baidu_url": "https://pan.baidu.com/s/1-ujQWH-LUTzaY7AuKE8t4Q?pwd=vjgk",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "解说员卡片只写语言模型+简称，删测试日志废话；解说关思考直出正文，原生没回通换网页请求再发。"
+  "notes": "双AI解说路线：KataGo分析发大模型，大模型根据信息写解说回解说框；提示词只喂要紧事实。"
 }
