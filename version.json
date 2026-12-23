@@ -1,7 +1,7 @@
 {
-  "version": "0.9.56",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.56/shiyu-weiqi-0.9.56.apk",
-  "baidu_url": "https://pan.baidu.com/s/1ZFtPuKkVvEybQ33Mapleqg?pwd=siky",
+  "version": "0.9.58",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.58/shiyu-weiqi-0.9.58.apk",
+  "baidu_url": "https://pan.baidu.com/s/15tbguziyDF8VaA_Jpyqpmg?pwd=v7n8",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "直播页第一排比赛名称第二排棋手；大模型配置保存升级不丢，解说醒目标正在使用的大模型。"
+  "notes": "解说框下面图标两排均衡SGF笔记不单独占行；大模型点「使用」才启用保存，直播绿标正在使用豆包。"
 }
