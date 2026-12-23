@@ -1,7 +1,7 @@
 {
-  "version": "0.9.68",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.68/shiyu-weiqi-0.9.68.apk",
-  "baidu_url": "https://pan.baidu.com/s/1Dj5xV0LxUfY8Rl2YaoEoXw?pwd=jqda",
+  "version": "0.9.69",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.69/shiyu-weiqi-0.9.69.apk",
+  "baidu_url": "https://pan.baidu.com/s/1lbCxw20rlor4NgwG45xcCA?pwd=2gpc",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "大模型失败原因显示在设置；方舟自动换ep-接入点；空正文少重试；真解说替换占位；本地解说智商表现提升。"
+  "notes": "真解说必须进最新一手解说框；换模型可以，简称跟实际讲的模型走；快速走子占位不叠；本地解说照样进框。"
 }
