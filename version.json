@@ -1,7 +1,7 @@
 {
-  "version": "0.9.67",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.67/shiyu-weiqi-0.9.67.apk",
-  "baidu_url": "https://pan.baidu.com/s/1-ujQWH-LUTzaY7AuKE8t4Q?pwd=vjgk",
+  "version": "0.9.68",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.68/shiyu-weiqi-0.9.68.apk",
+  "baidu_url": "https://pan.baidu.com/s/1Dj5xV0LxUfY8Rl2YaoEoXw?pwd=jqda",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "双AI解说路线：KataGo分析发大模型，大模型根据信息写解说回解说框；提示词只喂要紧事实。"
+  "notes": "大模型失败原因显示在设置；方舟自动换ep-接入点；空正文少重试；真解说替换占位；本地解说智商表现提升。"
 }
