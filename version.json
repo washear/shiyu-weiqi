@@ -1,7 +1,7 @@
 {
-  "version": "0.9.70",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.70/shiyu-weiqi-0.9.70.apk",
-  "baidu_url": "https://pan.baidu.com/s/1NU0EolP_HtiuUwUfy1C5Kw?pwd=226r",
+  "version": "0.9.71",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.71/shiyu-weiqi-0.9.71.apk",
+  "baidu_url": "https://pan.baidu.com/s/1Pa5THhupHaekLRcdEVlEkQ?pwd=8u53",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "本地先进：本地解说先立刻进框，大模型回话替换同一气泡，不回保留本地。预解说：名局/复盘预讲下几手，直播预备下一手A位，预约本局/最近100局后台串行缓存断点续做，可导入预解说包。"
+  "notes": "模型列表按速度排序快在前慢在后、注明快慢和实测秒数，慢·思考沉底。预约/最近100局整局SGF一次研究、分批回每手解说缓存，失败保留本地先进。"
 }
