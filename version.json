@@ -1,7 +1,7 @@
 {
-  "version": "0.9.51",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.51/shiyu-weiqi-0.9.51.apk",
-  "baidu_url": "https://pan.baidu.com/s/1HvzT1A8064-8H1OmfVDy1w?pwd=xbwj",
+  "version": "0.9.52",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.52/shiyu-weiqi-0.9.52.apk",
+  "baidu_url": "https://pan.baidu.com/s/1k7sWzhd-iRagIHjO9Lv4zA?pwd=cm4k",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "自备AI预设加火山方舟：数据面地址 https://ark.cn-beijing.volces.com/api/v3，模型名填豆包模型或Endpoint ID，Coding Plan地址不同别填错。"
+  "notes": "自备AI模型没回话修复：各种回复格式都认，加获取模型列表点选，火山方舟用ep-接入点ID。"
 }
