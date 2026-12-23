@@ -52,7 +52,8 @@
 
 当前版本：**最新版**（安卓 8.0 以上、64 位手机，可覆盖安装升级）
 
-- 百度网盘（国内推荐）：https://pan.baidu.com/s/1tbX-kSRh2xbiqfZzoBnhGg?pwd=3kti 提取码 3kti
+- GitHub Release（推荐，直接下安装包）：https://github.com/washear/shiyu-weiqi/releases/latest
+- 百度网盘：https://pan.baidu.com/s/1RWCb9H_8kF86yOTAt31dTw?pwd=c2xw
 - 谷歌云盘：https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk
 
 打开软件自动查新版，有新版自动下载，下载完点一次「安装」确认就升级好，什么都不用找。也可以在设置「关于」里点「检查升级」手动查。
@@ -161,4 +162,4 @@
 
 *《石语围棋》——落子有声，石语解棋。AI 时代功能最全面的围棋软件，创新玩法、热闹社区等你来试。更新记录见 [更新说明](更新说明.md)。*
 
-<!-- 当前版本：0.9.43 -->
+<!-- 当前版本：0.9.45 -->

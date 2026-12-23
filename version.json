@@ -1,7 +1,7 @@
 {
-  "version": "0.9.43",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.43/shiyu-weiqi-0.9.43.apk",
-  "baidu_url": "https://pan.baidu.com/s/1tbX-kSRh2xbiqfZzoBnhGg?pwd=3kti",
+  "version": "0.9.45",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.45/shiyu-weiqi-0.9.45.apk",
+  "baidu_url": "https://pan.baidu.com/s/1RWCb9H_8kF86yOTAt31dTw?pwd=c2xw",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "形势移出个人卡片、16位声音全核对；解说先认棋型名称讲作用不讲废话；直播列表删每盘日期、预告只写过几天的；规则加国旗、颜色黑白圆。"
+  "notes": "首页底部下载链接GitHub Release第一、百度第二、谷歌第三；自动升级GitHub直下。"
 }
