@@ -1,7 +1,7 @@
 {
-  "version": "0.9.55",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.55/shiyu-weiqi-0.9.55.apk",
-  "baidu_url": "https://pan.baidu.com/s/1kTisjxIZAMC4wbod258sLg?pwd=ykb8",
+  "version": "0.9.56",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.56/shiyu-weiqi-0.9.56.apk",
+  "baidu_url": "https://pan.baidu.com/s/1ZFtPuKkVvEybQ33Mapleqg?pwd=siky",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "自备AI三步一键连接：选服务商、只填密钥、自动找能用模型存好；火山方舟5步图示建接入点。"
+  "notes": "直播页第一排比赛名称第二排棋手；大模型配置保存升级不丢，解说醒目标正在使用的大模型。"
 }
