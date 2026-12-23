@@ -1,7 +1,7 @@
 {
-  "version": "0.9.69",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.69/shiyu-weiqi-0.9.69.apk",
-  "baidu_url": "https://pan.baidu.com/s/1lbCxw20rlor4NgwG45xcCA?pwd=2gpc",
+  "version": "0.9.70",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.70/shiyu-weiqi-0.9.70.apk",
+  "baidu_url": "https://pan.baidu.com/s/1NU0EolP_HtiuUwUfy1C5Kw?pwd=226r",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "真解说必须进最新一手解说框；换模型可以，简称跟实际讲的模型走；快速走子占位不叠；本地解说照样进框。"
+  "notes": "本地先进：本地解说先立刻进框，大模型回话替换同一气泡，不回保留本地。预解说：名局/复盘预讲下几手，直播预备下一手A位，预约本局/最近100局后台串行缓存断点续做，可导入预解说包。"
 }
