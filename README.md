@@ -52,11 +52,11 @@
 
 当前版本：**最新版**（安卓 8.0 以上、64 位手机，可覆盖安装升级）
 
-- GitHub Release（推荐，直接下安装包）：https://github.com/washear/shiyu-weiqi/releases/latest
-- 百度网盘：https://pan.baidu.com/s/1LqM2k6tjhpIgaLWbCx0ztg?pwd=696r
-- 谷歌云盘：https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk
+- GitHub直接下载安装包（推荐，APK 约 89MB，不用解压）：https://github.com/washear/shiyu-weiqi/releases/download/v0.9.47/shiyu-weiqi-0.9.47.apk
+- 百度网盘（压缩包备用，要解压）：https://pan.baidu.com/s/1CbvPbiZygZuhSo_-uNgPAQ?pwd=6mam
+- 谷歌云盘（压缩包备用，要解压）：https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk
 
-打开软件自动查新版，有新版自动下载，下载完点一次「安装」确认就升级好，什么都不用找。也可以在设置「关于」里点「检查升级」手动查。
+打开软件自动查新版，有新版直接从 GitHub 下载 APK 安装包（约 89MB，绝不下压缩包），下载完点一次「安装」确认就升级好。WiFi 自动下载；移动数据先提示约 89MB、点同意才下，设置「关于」里可改成移动数据也自动下载。也可以在设置「关于」里点「检查升级」手动查。APK 只放 GitHub Release，下载走 GitHub 免费带宽，不花我们的流量；百度、谷歌备用也是他们平台的流量，不走社区服务器下大包。
 
 压缩包里三个文件：《功能与使用说明》、APK 安装包、云电脑部署包。解压后点 APK 安装即可，社区服务器已上线、地址预置进软件，打开「社区」直接注册登录，不用填地址。
 
@@ -162,4 +162,4 @@
 
 *《石语围棋》——落子有声，石语解棋。AI 时代功能最全面的围棋软件，创新玩法、热闹社区等你来试。更新记录见 [更新说明](更新说明.md)。*
 
-<!-- 当前版本：0.9.46 -->
+<!-- 当前版本：0.9.47 -->

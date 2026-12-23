@@ -1,7 +1,7 @@
 {
-  "version": "0.9.46",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.46/shiyu-weiqi-0.9.46.apk",
-  "baidu_url": "https://pan.baidu.com/s/1LqM2k6tjhpIgaLWbCx0ztg?pwd=696r",
+  "version": "0.9.47",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.47/shiyu-weiqi-0.9.47.apk",
+  "baidu_url": "https://pan.baidu.com/s/1CbvPbiZygZuhSo_-uNgPAQ?pwd=6mam",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "解说讲多目的攻防：AI预测与实际对照、多目的、攻防属性看子力、与上一手关系、预测与预备方案。"
+  "notes": "升级直下GitHub APK不下压缩包；WiFi自动下、移动数据先提示约89MB点同意才下，设置可改。"
 }
