@@ -1,7 +1,7 @@
 {
-  "version": "0.9.52",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.52/shiyu-weiqi-0.9.52.apk",
-  "baidu_url": "https://pan.baidu.com/s/1k7sWzhd-iRagIHjO9Lv4zA?pwd=cm4k",
+  "version": "0.9.54",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.54/shiyu-weiqi-0.9.54.apk",
+  "baidu_url": "https://pan.baidu.com/s/1qYUlqTPtUwEHGySEh9UcYA?pwd=22jp",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "自备AI模型没回话修复：各种回复格式都认，加获取模型列表点选，火山方舟用ep-接入点ID。"
+  "notes": "自动升级先比版本：清单版本与当前一样或更低不提示不下载，只有更高才升级。"
 }
