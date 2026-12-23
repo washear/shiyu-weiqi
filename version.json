@@ -1,7 +1,7 @@
 {
-  "version": "0.9.50",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.50/shiyu-weiqi-0.9.50.apk",
-  "baidu_url": "https://pan.baidu.com/s/1evXDcZ5CT3vQAq-NI47FqQ?pwd=5vy3",
+  "version": "0.9.51",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.51/shiyu-weiqi-0.9.51.apk",
+  "baidu_url": "https://pan.baidu.com/s/1HvzT1A8064-8H1OmfVDy1w?pwd=xbwj",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "自备AI连接修复：请求走软件直发绕开跨域，测试分清密钥/模型名/网络，常用服务商预设；升级直下GitHub APK。"
+  "notes": "自备AI预设加火山方舟：数据面地址 https://ark.cn-beijing.volces.com/api/v3，模型名填豆包模型或Endpoint ID，Coding Plan地址不同别填错。"
 }
