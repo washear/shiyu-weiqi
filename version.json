@@ -1,7 +1,7 @@
 {
-  "version": "0.9.45",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.45/shiyu-weiqi-0.9.45.apk",
-  "baidu_url": "https://pan.baidu.com/s/1RWCb9H_8kF86yOTAt31dTw?pwd=c2xw",
+  "version": "0.9.46",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.46/shiyu-weiqi-0.9.46.apk",
+  "baidu_url": "https://pan.baidu.com/s/1LqM2k6tjhpIgaLWbCx0ztg?pwd=696r",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "首页底部下载链接GitHub Release第一、百度第二、谷歌第三；自动升级GitHub直下。"
+  "notes": "解说讲多目的攻防：AI预测与实际对照、多目的、攻防属性看子力、与上一手关系、预测与预备方案。"
 }
