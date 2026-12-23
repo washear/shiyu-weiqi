@@ -1,7 +1,7 @@
 {
-  "version": "0.9.65",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.65/shiyu-weiqi-0.9.65.apk",
-  "baidu_url": "https://pan.baidu.com/s/181HxUUlXBuUu3L0_np0F1Q?pwd=595i",
+  "version": "0.9.66",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.66/shiyu-weiqi-0.9.66.apk",
+  "baidu_url": "https://pan.baidu.com/s/1USDlwRqPSRtX66lAEA4lgg?pwd=5w6q",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "大模型真调用：先发测试消息有回应才算连上，没点使用也真发、模型不对自动换能用的，日志标明每环节。"
+  "notes": "解说员卡片只写语言模型+简称，删测试日志废话；解说关思考直出正文，原生没回通换网页请求再发。"
 }
