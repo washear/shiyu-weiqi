@@ -1,7 +1,7 @@
 {
-  "version": "0.9.62",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.62/shiyu-weiqi-0.9.62.apk",
-  "baidu_url": "https://pan.baidu.com/s/17XYszeSwvK0JJDT8ufDxGw?pwd=hrcm",
+  "version": "0.9.65",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.65/shiyu-weiqi-0.9.65.apk",
+  "baidu_url": "https://pan.baidu.com/s/181HxUUlXBuUu3L0_np0F1Q?pwd=595i",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "简称跟实际模型走；解说六环节检查留日志，修质量。"
+  "notes": "大模型真调用：先发测试消息有回应才算连上，没点使用也真发、模型不对自动换能用的，日志标明每环节。"
 }
