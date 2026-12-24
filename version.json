@@ -1,7 +1,7 @@
 {
-  "version": "0.9.71",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.71/shiyu-weiqi-0.9.71.apk",
-  "baidu_url": "https://pan.baidu.com/s/1Pa5THhupHaekLRcdEVlEkQ?pwd=8u53",
+  "version": "0.9.74",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.74/shiyu-weiqi-0.9.74.apk",
+  "baidu_url": "https://pan.baidu.com/s/1VfAcvBIwsiqiFZS1IxKBBA?pwd=hq9x",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "模型列表按速度排序快在前慢在后、注明快慢和实测秒数，慢·思考沉底。预约/最近100局整局SGF一次研究、分批回每手解说缓存，失败保留本地先进。"
+  "notes": "解说坐标完整显示（下在R14、首选在R17）；执黑执白去灰影；古代名家专属照片风头像、现代无照片棋手AI绘制头像；顶部菜单压矮图标正方形。"
 }
