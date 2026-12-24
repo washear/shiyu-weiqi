@@ -1,7 +1,7 @@
 {
-  "version": "0.9.74",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.74/shiyu-weiqi-0.9.74.apk",
-  "baidu_url": "https://pan.baidu.com/s/1VfAcvBIwsiqiFZS1IxKBBA?pwd=hq9x",
+  "version": "0.9.75",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.75/shiyu-weiqi-0.9.75.apk",
+  "baidu_url": "https://pan.baidu.com/s/1pcXYqQUQyjMYZ6bGUhu3Iw?pwd=ekrt",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "解说坐标完整显示（下在R14、首选在R17）；执黑执白去灰影；古代名家专属照片风头像、现代无照片棋手AI绘制头像；顶部菜单压矮图标正方形。"
+  "notes": "棋手头像像本人（真照片15人+照本人绘制8人，44px）；施襄夏统一；名局精解累计40盘随包预解说9519手，著名超一流优先。"
 }
