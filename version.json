@@ -1,7 +1,7 @@
 {
-  "version": "0.9.78",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.78/shiyu-weiqi-0.9.78.apk",
-  "baidu_url": "https://pan.baidu.com/s/1Kqsd9wC0Ksg0XRYMnD-HgQ?pwd=xhbr",
+  "version": "0.9.79",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.79/shiyu-weiqi-0.9.79.apk",
+  "baidu_url": "https://pan.baidu.com/s/1-KbLs3TagfHMlp7o3vmjBA?pwd=8yz5",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "名局整个页面完全照直播，点当湖十局直接进棋盘解说；顶部菜单统一方形；今天直播解说上云端。"
+  "notes": "打开先显示正在打开、加载好直接新版页面；名局照直播、点当湖进第一手；直播云端解说先下最近；棋谱分享微信复制链接。"
 }
