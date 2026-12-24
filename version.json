@@ -1,7 +1,7 @@
 {
-  "version": "0.9.82",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.82/shiyu-weiqi-0.9.82.apk",
-  "baidu_url": "https://pan.baidu.com/s/1vBK6Vg_j8pFJmOCOSUSkeA?pwd=715v",
+  "version": "0.9.83",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.83/shiyu-weiqi-0.9.83.apk",
+  "baidu_url": "https://pan.baidu.com/s/1wdIddbryRA1_iqJ0d_ER5g?pwd=2hbj",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "覆盖升级直接生效，不用卸载；账号和大模型配置保留。"
+  "notes": "解说从第一句显示；风格三档默认简洁讲棋；声音全核对；默认叶蓁蓁。"
 }
