@@ -1,7 +1,7 @@
 {
-  "version": "0.9.76",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.76/shiyu-weiqi-0.9.76.apk",
-  "baidu_url": "https://pan.baidu.com/s/10desVi2mjmD_-cJ91fIeQw?pwd=khsn",
+  "version": "0.9.77",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.77/shiyu-weiqi-0.9.77.apk",
+  "baidu_url": "https://pan.baidu.com/s/1T1QPKioWcjTciCsFqMx8Kw?pwd=riqi",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "直播/名局大模型解说真进框；云端预解说打开增量下载，直播每步直接读云端解说，觉得不好可切自己的模型。"
+  "notes": "直播云端解说命得中：直播按棋手赛事日期映射最近100盘云端解说，云端补live key，点直播每步直接读云端解说；解说员动态头像说话动停下静。"
 }
