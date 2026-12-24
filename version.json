@@ -1,7 +1,7 @@
 {
-  "version": "0.9.81",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.81/shiyu-weiqi-0.9.81.apk",
-  "baidu_url": "https://pan.baidu.com/s/1va01BjE-m7YisiJ8K7PRvA?pwd=z7cm",
+  "version": "0.9.82",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.82/shiyu-weiqi-0.9.82.apk",
+  "baidu_url": "https://pan.baidu.com/s/1vBK6Vg_j8pFJmOCOSUSkeA?pwd=715v",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "先进主页、用功能才登录；一键登录入口恢复；登录修好、覆盖升级保持登录。"
+  "notes": "覆盖升级直接生效，不用卸载；账号和大模型配置保留。"
 }
