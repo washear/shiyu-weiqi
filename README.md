@@ -89,8 +89,8 @@
 
 当前版本：**最新版**（安卓 8.0 以上、64 位手机，可覆盖安装升级）
 
-- GitHub直接下载安装包（推荐，APK 约 89MB，不用解压）：https://github.com/washear/shiyu-weiqi/releases/download/v0.9.80/shiyu-weiqi-0.9.80.apk
-- 百度网盘（压缩包，要解压）：https://pan.baidu.com/s/1bSvMIyn3s0JGawoTMxB04w?pwd=w7d5
+- GitHub直接下载安装包（推荐，APK 约 89MB，不用解压）：https://github.com/washear/shiyu-weiqi/releases/download/v0.9.81/shiyu-weiqi-0.9.81.apk
+- 百度网盘（压缩包，要解压）：https://pan.baidu.com/s/1va01BjE-m7YisiJ8K7PRvA?pwd=z7cm
 - 谷歌云盘（压缩包备用，要解压）：https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk
 
 打开软件自动查新版，有新版直接从 GitHub 下载 APK 安装包（约 89MB，绝不下压缩包），下载完点一次「安装」确认就升级好。WiFi 自动下载；移动数据先提示约 89MB、点同意才下，设置「关于」里可改成移动数据也自动下载。也可以在设置「关于」里点「检查升级」手动查。APK 只放 GitHub Release，下载走 GitHub 免费带宽，不花我们的流量；百度、谷歌备用也是他们平台的流量，不走社区服务器下大包。
@@ -199,4 +199,4 @@
 
 *《石语围棋》——落子有声，石语解棋。AI 时代功能最全面的围棋软件，创新玩法、热闹社区等你来试。更新记录见 [更新说明](更新说明.md)。*
 
-<!-- 当前版本：0.9.80 -->
+<!-- 当前版本：0.9.81 -->
