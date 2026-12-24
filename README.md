@@ -59,6 +59,20 @@
 
 一句话：**别人是棋盘，我们是棋盘+解说席+聊天室+新闻+社区+新玩法。**
 
+## 界面截图（最新版）
+
+<!-- 每版更新：README截图随软件版本更新，用最新版界面实截，替换screenshots/下同名文件 -->
+
+| 首页 | 直播 | 名局 |
+|---|---|---|
+| <img src="screenshots/01-首页.jpg" width="240" alt="首页"> | <img src="screenshots/02-直播.jpg" width="240" alt="直播"> | <img src="screenshots/03-名局.jpg" width="240" alt="名局"> |
+| **练习** | **定式** | **对弈** |
+| <img src="screenshots/04-练习.jpg" width="240" alt="练习"> | <img src="screenshots/10-定式.jpg" width="240" alt="定式"> | <img src="screenshots/05-对弈.jpg" width="240" alt="对弈"> |
+| **复盘** | **解说框** | **大模型设置** |
+| <img src="screenshots/06-复盘.jpg" width="240" alt="复盘"> | <img src="screenshots/11-解说框.jpg" width="240" alt="解说框"> | <img src="screenshots/12-大模型设置.jpg" width="240" alt="大模型设置"> |
+| **新闻** | **社区** | **设置** |
+| <img src="screenshots/07-新闻.jpg" width="240" alt="新闻"> | <img src="screenshots/08-社区.jpg" width="240" alt="社区"> | <img src="screenshots/09-设置.jpg" width="240" alt="设置"> |
+
 ---
 
 ## 详细介绍
