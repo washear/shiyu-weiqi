@@ -1,7 +1,7 @@
 {
-  "version": "0.9.84",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.84/shiyu-weiqi-0.9.84.apk",
-  "baidu_url": "https://pan.baidu.com/s/1v3mPqFXeavKMRTJkME1dqw?pwd=vy2i",
+  "version": "0.9.85",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.85/shiyu-weiqi-0.9.85.apk",
+  "baidu_url": "https://pan.baidu.com/s/1BfbwiXlqw4BMx3fKkCT6uw?pwd=rhe4",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "语言三选：界面语言、解说词文本、解说员语音分开选，也可跟随界面一改全改。"
+  "notes": "AI定式加解说只聊棋讲胜率优劣；名局页上名局下棋谱库十万局，每步都解说不跳步；名局解说页照直播只留名称棋手棋盘解说框输入框，解说员在左。"
 }
