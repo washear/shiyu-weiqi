@@ -1,7 +1,7 @@
 {
-  "version": "0.9.96",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.96/Stone-Talk-0.9.96.apk",
-  "baidu_url": "https://pan.baidu.com/s/1NAdsLd83lKdku9ZOYg8zDw?pwd=tth7",
+  "version": "0.9.97",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.97/Stone-Talk-0.9.97.apk",
+  "baidu_url": "https://pan.baidu.com/s/1kSqg9xIaw_tUqpH14OaW4w?pwd=yzdq",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "解说包放谷歌和GitHub、打开软件按清单增量下载、失败退回社区服务器，不再吃服务器配额；术语按棋形对照表判定、ABCDE五步保留。覆盖安装不用重新注册、不用再填大模型。"
+  "notes": "网上对局解说只从网上下载正确的解说：手机本地胡说八道全删，没下到显示正在下载；解说包谷歌/GitHub竞速下载、最后导入盖掉旧缓存；解说删台湾话句、不提口音方言。覆盖安装不用重新注册、不用再填大模型。"
 }
