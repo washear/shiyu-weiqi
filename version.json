@@ -1,7 +1,7 @@
 {
-  "version": "0.9.95",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.95/Stone-Talk-0.9.95.apk",
-  "baidu_url": "https://pan.baidu.com/s/1qheEFQfs7fxPZkw_oxcIGA?pwd=cpiu",
+  "version": "0.9.96",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.96/Stone-Talk-0.9.96.apk",
+  "baidu_url": "https://pan.baidu.com/s/1NAdsLd83lKdku9ZOYg8zDw?pwd=tth7",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "术语按棋形对照表判定：托靠分角部方向、挡推分清，看见什么棋形就是那个术语；云端解说优先ABCDE五步、检查新版窗口往上面弹出保留。覆盖安装不用重新注册、不用再填大模型。"
+  "notes": "解说包放谷歌和GitHub、打开软件按清单增量下载、失败退回社区服务器，不再吃服务器配额；术语按棋形对照表判定、ABCDE五步保留。覆盖安装不用重新注册、不用再填大模型。"
 }
