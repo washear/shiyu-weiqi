@@ -1,4 +1,4 @@
-# 《石语围棋》
+# 《石语围棋》 Stone Talk
 
 **落子有声，石语解棋。**
 
@@ -90,7 +90,7 @@
 
 当前版本：**最新版**（安卓 8.0 以上、64 位手机，可覆盖安装升级）
 
-- GitHub直接下载安装包（推荐，APK 约 77MB，不用解压）：https://github.com/washear/shiyu-weiqi/releases/download/v0.9.88/shiyu-weiqi-0.9.88.apk
+- GitHub直接下载安装包（推荐，APK 约 77MB，不用解压）：https://github.com/washear/shiyu-weiqi/releases/download/v0.9.88/Stone-Talk-0.9.88.apk
 - 百度网盘（压缩包，要解压）：https://pan.baidu.com/s/1pa1H-IxKyk4HNGn8WJBCsg?pwd=xb6g
 - 谷歌云盘（压缩包备用，要解压）：https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk
 
