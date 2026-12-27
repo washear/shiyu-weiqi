@@ -1,7 +1,7 @@
 {
-  "version": "0.9.87",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.87/shiyu-weiqi-0.9.87.apk",
-  "baidu_url": "https://pan.baidu.com/s/1cl0GFEfqSCKylSnywf540g?pwd=499p",
+  "version": "0.9.88",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.88/shiyu-weiqi-0.9.88.apk",
+  "baidu_url": "https://pan.baidu.com/s/1pa1H-IxKyk4HNGn8WJBCsg?pwd=xb6g",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "注册页不显示已注册人数，没配好的一键登录不显示；解说ABCD改中间色去白边，A/B/C预测下一手AI推荐前三、本手应下D位；术语按棋形判定爬挡分清，官子分双后先手逆收双先按出入算；新闻更多无白底。"
+  "notes": "解说模板废话全删：第一句颜色步数术语，接着讲目的赚亏、上一步预测有没有命中，再预测下一手A/B/C，胜率涨跌20个百分点以上才讲；术语按棋形用对不解释意思，解说员不提口音只讲棋；ABCD按默认香榧木棋盘配深蓝直接写棋盘无底色无白边；云端新解说优先于手机旧缓存。"
 }
