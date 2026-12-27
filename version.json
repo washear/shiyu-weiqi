@@ -1,7 +1,7 @@
 {
-  "version": "0.9.94",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.94/Stone-Talk-0.9.94.apk",
-  "baidu_url": "https://pan.baidu.com/s/1H6rs_VFomnXDP6am4hMwiw?pwd=s6ab",
+  "version": "0.9.95",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.95/Stone-Talk-0.9.95.apk",
+  "baidu_url": "https://pan.baidu.com/s/1qheEFQfs7fxPZkw_oxcIGA?pwd=cpiu",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "网上对局解说云端优先：打开先查云端、命中直接进框ABCDE标棋盘，本地不盖云端；检查新版窗口往上面弹出。覆盖安装不用重新注册、不用再填大模型。"
+  "notes": "术语按棋形对照表判定：托靠分角部方向、挡推分清，看见什么棋形就是那个术语；云端解说优先ABCDE五步、检查新版窗口往上面弹出保留。覆盖安装不用重新注册、不用再填大模型。"
 }
