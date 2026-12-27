@@ -1,7 +1,7 @@
 {
-  "version": "0.9.88",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.88/Stone-Talk-0.9.88.apk",
-  "baidu_url": "https://pan.baidu.com/s/1pa1H-IxKyk4HNGn8WJBCsg?pwd=xb6g",
+  "version": "0.9.89",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.89/Stone-Talk-0.9.89.apk",
+  "baidu_url": "https://pan.baidu.com/s/1pAkel9ERgd7cGlNxRzQPjQ?pwd=u4mn",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "解说模板废话全删：第一句颜色步数术语，接着讲目的赚亏、上一步预测有没有命中，再预测下一手A/B/C，胜率涨跌20个百分点以上才讲；术语按棋形用对不解释意思，解说员不提口音只讲棋；ABCD按默认香榧木棋盘配深蓝直接写棋盘无底色无白边；云端新解说优先于手机旧缓存。"
+  "notes": "ABC按AI预测下一手胜率最高前三标，本手应下点是D位，算不出就不标、不乱点；术语按棋形判定；解说员介绍只写哪里人，解说永不提口音；直播列表填满，比赛名后日期括号简写；首页新闻五条；英文名Stone Talk。覆盖安装不用重新注册、不用再填大模型。"
 }
