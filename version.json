@@ -1,7 +1,7 @@
 {
-  "version": "0.9.90",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.90/Stone-Talk-0.9.90.apk",
-  "baidu_url": "https://pan.baidu.com/s/1L6y8s1bI7QCi3UJgR5DM2g?pwd=82mp",
+  "version": "0.9.91",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.91/Stone-Talk-0.9.91.apk",
+  "baidu_url": "https://pan.baidu.com/s/1mwTA8KGlrfBwyOKZ3yIB-Q?pwd=dnc7",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "修AI出错：补上征子、枷判定，打吃、贴身局面不再分析失败。覆盖安装不用重新注册、不用再填大模型。"
+  "notes": "ABC改AI推荐最好三步、逐个说清标棋盘，解说没说ABC自动补上；术语爬/跳/小尖修正。覆盖安装不用重新注册、不用再填大模型。"
 }
