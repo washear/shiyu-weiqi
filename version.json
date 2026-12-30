@@ -1,7 +1,7 @@
 {
-  "version": "0.9.98",
-  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.98/Stone-Talk-0.9.98.apk",
-  "baidu_url": "https://pan.baidu.com/s/1KJDH7r69UBAs925o2410DA?pwd=x6jj",
+  "version": "0.9.99",
+  "apk_url": "https://github.com/washear/shiyu-weiqi/releases/download/v0.9.99/Stone-Talk-0.9.99.apk",
+  "baidu_url": "https://pan.baidu.com/s/1HOG-loHORXJiJh4s6Q_gow?pwd=hwc9",
   "google_url": "https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk",
-  "notes": "升级框贴页面底部往上弹、顺手就能点；棋盘ABCDE推荐五步字母标在棋盘上；自动升级多源并行查最高版、旧缓存盖不住新版。覆盖安装不用重新注册、不用再填大模型。"
+  "notes": "解说框摆A位变化图、术语守角开拆点分清、首页无直播摆上一盘不空盘。覆盖安装不用重新注册、不用再填大模型。"
 }
