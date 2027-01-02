@@ -1716,6 +1716,102 @@
    "sha256": "136a87c4e6483688bd6b1c90d5a8817e0c5685772f438f385f2f3a8b663029d7",
    "github": "https://raw.githubusercontent.com/washear/shiyu-weiqi/main/commentary/packs/daily-128126a85b.json",
    "google": "https://drive.google.com/uc?export=download&id=1NISPgK3thShU9MykkayIK8Mg8JL1M-Cz"
+  },
+  {
+   "gameId": "daily-ccc085ea6e",
+   "black": "辜梓豪",
+   "white": "许皓鋐",
+   "event": "东湖十局围棋世界冠军争霸赛第2轮",
+   "date": "2026-12-31",
+   "moves": 275,
+   "bytes": 516687,
+   "sha256": "ca24cce399f845488c37bfcb47d8ffb15b0d8d141bd970e20de7232807b8b578",
+   "github": "https://raw.githubusercontent.com/washear/shiyu-weiqi/main/commentary/packs/daily-ccc085ea6e.json",
+   "google": "https://drive.google.com/uc?export=download&id=1JmipnQRdlvD4VGJKcuNzm1lA-8dDBx3S"
+  },
+  {
+   "gameId": "daily-fe998df7ca",
+   "black": "廖元赫",
+   "white": "许皓鋐",
+   "event": "东湖十局世界冠军争霸赛1轮",
+   "date": "2026-12-31",
+   "moves": 227,
+   "bytes": 413472,
+   "sha256": "dfaf7455aa802ed649591901268018729a4decea316658974b4dd42cb0e23227",
+   "github": "https://raw.githubusercontent.com/washear/shiyu-weiqi/main/commentary/packs/daily-fe998df7ca.json",
+   "google": "https://drive.google.com/uc?export=download&id=1k_q6hypMaJ6P8Vl5UgLlCQAYV2_Lr_lT"
+  },
+  {
+   "gameId": "daily-0e202cab3f",
+   "black": "辜梓豪",
+   "white": "范廷钰",
+   "event": "东湖十局世界冠军争霸赛1轮",
+   "date": "2026-12-31",
+   "moves": 188,
+   "bytes": 340774,
+   "sha256": "3db07b64053cede4ee2d2f339b0e2e5d6bcdf53a7a8afbacbe92e39855d6de8b",
+   "github": "https://raw.githubusercontent.com/washear/shiyu-weiqi/main/commentary/packs/daily-0e202cab3f.json",
+   "google": "https://drive.google.com/uc?export=download&id=1tVUdE___taEE2Cq0XK1kgSmCtlMDeh9A"
+  },
+  {
+   "gameId": "daily-709c28b228",
+   "black": "范廷钰",
+   "white": "廖元赫",
+   "event": "东湖十局世界冠军争霸赛2轮",
+   "date": "2026-12-31",
+   "moves": 74,
+   "bytes": 128118,
+   "sha256": "905bb1033c48800a3f2b982814f4b383aa0dc87a99afc3224f5f8efa66d40bdf",
+   "github": "https://raw.githubusercontent.com/washear/shiyu-weiqi/main/commentary/packs/daily-709c28b228.json",
+   "google": "https://drive.google.com/uc?export=download&id=1wma6l5j_6sVg8qtazzQoHLkDb6J5KQ6o"
+  },
+  {
+   "gameId": "daily-c9248b1ad3",
+   "black": "申真谞",
+   "white": "李维清",
+   "event": "韩亚银行第23届韩国联赛4轮加德士-华城4番棋主将",
+   "date": "2027-01-02",
+   "moves": 215,
+   "bytes": 422896,
+   "sha256": "fcb4f2b176acfe27aea74bf01a7a748ab765ee5e4c6f96c29d50504fb867f7cb",
+   "github": "https://raw.githubusercontent.com/washear/shiyu-weiqi/main/commentary/packs/daily-c9248b1ad3.json",
+   "google": "https://drive.google.com/uc?export=download&id=1njVH3769GGYJuXWEE-0VgK-HsPzEBBde"
+  },
+  {
+   "gameId": "daily-c67daceb21",
+   "black": "李昌锡",
+   "white": "李元荣",
+   "event": "韩亚银行第23届韩国联赛4轮加德士-华城4番棋",
+   "date": "2027-01-02",
+   "moves": 246,
+   "bytes": 474292,
+   "sha256": "795a09481d21d58ee5d96f57d14ed5794223f99e3c842fe07717f005326026a0",
+   "github": "https://raw.githubusercontent.com/washear/shiyu-weiqi/main/commentary/packs/daily-c67daceb21.json",
+   "google": "https://drive.google.com/uc?export=download&id=1udH4cWQsr0YOEJG618eJ-mseSlxtykcx"
+  },
+  {
+   "gameId": "daily-0f0d87086e",
+   "black": "柳珉滢",
+   "white": "王星昊",
+   "event": "韩亚银行第23届韩国联赛4轮加德士-华城4番棋",
+   "date": "2027-01-02",
+   "moves": 180,
+   "bytes": 343747,
+   "sha256": "2d292a9463e8021e565c78099b72c4485263ae0aaae9621695796c7ad1995042",
+   "github": "https://raw.githubusercontent.com/washear/shiyu-weiqi/main/commentary/packs/daily-0f0d87086e.json",
+   "google": "https://drive.google.com/uc?export=download&id=1mbyhH3QDHM9n2kYGr-gsQ4Ff9Z1TQ5df"
+  },
+  {
+   "gameId": "daily-3e493d4ed9",
+   "black": "金明训",
+   "white": "朴珉奎",
+   "event": "韩亚银行第23届韩国联赛4轮加德士-华城4番棋",
+   "date": "2027-01-02",
+   "moves": 177,
+   "bytes": 337478,
+   "sha256": "ceed0a8d00ab9830b468f8749bcaae1c2914de2adbca95b2521e12974e3b9430",
+   "github": "https://raw.githubusercontent.com/washear/shiyu-weiqi/main/commentary/packs/daily-3e493d4ed9.json",
+   "google": "https://drive.google.com/uc?export=download&id=1sCy2kHfYHpJd8KRHj5CPexVLwIzzNiKO"
   }
  ]
 }
