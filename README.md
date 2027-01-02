@@ -5,7 +5,7 @@
 ## 下载安卓版（最新版）
 
 - GitHub直接下载APK（推荐，不用解压，约77MB）：https://github.com/washear/shiyu-weiqi/releases/download/v0.9.107/Stone-Talk-0.9.107.apk
-- 百度网盘（压缩包，要解压）：https://pan.baidu.com/s/1HOG-loHORXJiJh4s6Q_gow?pwd=hwc9
+- 百度网盘（压缩包，要解压）：https://pan.baidu.com/s/1xgNMSLfHuzT14Iwkr6hHFw?pwd=xj39
 - 谷歌云盘（压缩包备用，要解压）：https://drive.google.com/file/d/13Gg-kM3dtoZhd3COnIhXoMUbfbhTikNG/view?usp=drivesdk
 
 安卓8.0以上64位手机，可覆盖安装；打开软件自动查新版，有新版直接从GitHub下载APK，点一次「安装」确认就升级好。压缩包里三个文件：《功能与使用说明》、APK安装包、云电脑部署包。每版改了什么看[更新说明](更新说明.md)，意见反馈：hunsun281@gmail.com
